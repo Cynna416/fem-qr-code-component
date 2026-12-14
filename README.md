@@ -37,6 +37,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 <!--! 
 - Solution URL: [Add solution URL here](https://your-solution-url.com)
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+  - For this one, add the live github page for this project
 !-->
 
 ## My process
@@ -99,8 +100,11 @@ Describe how you used AI tools (if any) during this project. This helps demonstr
 <!-- TODO -->
 <!--!
 - Website - [Add your name here](https://www.your-site.com)
+  - Add GitHub Profile
 - Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
 - Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- LinkedIn
+- Other Code accounts with profiles
 -->
 <!--! **Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.** -->
 
