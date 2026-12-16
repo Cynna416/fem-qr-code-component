@@ -26,7 +26,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 <!--! 
 ### Screenshot
 
-![](./screenshot.jpg)
+![QR code component preview](./screenshot.jpg)
 !-->
 <!--! Add a screenshot of your solution -->
 <!--! **Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.** -->
@@ -35,8 +35,9 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 <!-- TODO -->
 <!--! 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [GitHub Repository](https://your-solution-url.com)
+  - URL to GitHub repo
+- Live Site URL: [Live Demo](https://your-live-site-url.com)
   - For this one, add the live github page for this project
 !-->
 
@@ -61,9 +62,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 <!-- TODO -->
 <!--!
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
-
-you can add code snippets
+- Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+- A short note (plus an optional small code snippet) highlighting one thing that clicked for you—like centering a card with min-height: 100vh and Flexbox, or setting up a two-account SSH workflow
 !-->
 
 ### Continued development
