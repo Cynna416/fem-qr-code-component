@@ -4,13 +4,14 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ## Table of contents
 
-<!-- TODO -->
-<!-- !
 - [Overview](#overview)
   - [Screenshot](#screenshot)
-  - [Links](#links)
+  <!--? - [Links](#links) -->
 - [My process](#my-process)
   - [Built with](#built-with)
+
+<!--* IN-PROGRESS -->
+<!-- !
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
@@ -22,14 +23,11 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ## Overview
 
-<!-- TODO -->
-<!--! 
 ### Screenshot
 
-![QR code component preview](./screenshot.jpg)
-!-->
-<!--! Add a screenshot of your solution -->
-<!--! **Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.** -->
+![QR code component desktop preview](./images/preview-desktop.png)
+
+![QR code component mobile preview](./images/preview-mobile.png)
 
 ### Links
 
@@ -45,18 +43,11 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Built with
 
-<!-- TODO -->
-<!--!  
 - Semantic HTML5 markup
 - CSS custom properties
-- Flexbox
+- CSS style variables
 - CSS Grid
-- Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-!-->
-<!--! **Note: These are just examples. Delete this note and replace the list above with your own choices** -->
+- Layout responsiveness
 
 ### What I learned
 
