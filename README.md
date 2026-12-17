@@ -9,10 +9,10 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   <!--? - [Links](#links) -->
 - [My process](#my-process)
   - [Built with](#built-with)
-
-<!--* IN-PROGRESS -->
-<!-- !
   - [What I learned](#what-i-learned)
+
+<!--? IN-PROGRESS -->
+<!-- !
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
@@ -25,8 +25,10 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Screenshot
 
+**Desktop Preview**
 ![QR code component desktop preview](./images/preview-desktop.png)
 
+**Mobile Preview**
 ![QR code component mobile preview](./images/preview-mobile.png)
 
 ### Links
@@ -45,17 +47,66 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 - Semantic HTML5 markup
 - CSS custom properties
-- CSS style variables
 - CSS Grid
 - Layout responsiveness
 
 ### What I learned
 
-<!-- TODO -->
-<!--!
-- Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
-- A short note (plus an optional small code snippet) highlighting one thing that clicked for you—like centering a card with min-height: 100vh and Flexbox, or setting up a two-account SSH workflow
-!-->
+*There are a few topics of focus that I want to cover for this area:*
+
+- **Semantic HTML & Design Systems:**
+  - I focused on using HTML semantic tags (`<main>`, `<article>`, `<footer>`), rather than using generic markup (`<div>`).
+
+    ```HTML
+    <main>
+      <article>
+        ...
+      </article>
+    </main>
+    ```
+
+  - I also organized the contents of the style guide with CSS custom properties (`:root`, `var()`).
+
+    ```CSS
+    :root {
+      --color-white: hsl(0, 0%, 100%);
+      /* More color variables */
+
+      --font-family-base: "Outfit", sans-serif;
+      /* More styles from style guide */
+    }
+    ```
+
+  - Using `rem` units instead of hardcoded `px` also helped make this component more accessible as `rem` units are more flexible when adjusting the page size (it also made spacing and typography much easier to keep consistent)
+
+    ```CSS
+    .card p {
+      font-size: 1.35rem;
+      color: var(--color-slate-500);
+      font-weight: var(--font-weight-regular);
+      line-height: 1.5;
+      padding-bottom: 1rem;
+    }
+    ```
+
+- **CSS Vertical Centering:**
+  - This project helped reinforce how vertical centering works in CSS. In the past, I struggled to center elements vertically because the parent container didn't have an explicit height. Using `min-height: 100vh;` alongside CSS Grid's `place-items: center;` solved this without the need for a fixed height.
+
+    ```CSS
+    main {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+    }
+    ```
+
+- **Professional Git & GitHub Workflow:**
+  - I used this challenge to practice a structured GitHub workflow, which include:
+    1. *Breaking the build into Issues*
+    2. *Placing the issues into a Milestone to track and see the progress of the project build in stages*
+    3. *Working on separate branches that correlated to the current issue type, number, and task/s* (`feat/1-issue-task`, `style/2-issue-task`, `docs/3-issue-task`, *etc*)
+    4. *Merging changes through Pull Requests, rather than just pushing directly into the* `main`
+    5. *Updating local* `main` *before moving on to the next branch and issue task/build*
 
 ### Continued development
 
