@@ -1,20 +1,27 @@
-# Frontend Mentor - QR code component solution
+# Frontend Mentor - QR Code Component Solution
 
 This is a solution to the [QR code component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
-## Table of contents
+## Table of Contents
 
-- [Overview](#overview)
-  - [Screenshot](#screenshot)
-  <!--? - [Links](#links) -->
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
+- [Frontend Mentor - QR Code Component Solution](#frontend-mentor---qr-code-component-solution)
+  - [Table of Contents](#table-of-contents)
+  - [Overview](#overview)
+    - [Screenshots](#screenshots)
+      - [Mobile Preview](#mobile-preview)
+      - [Desktop Preview](#desktop-preview)
+    - [Links](#links)
+  - [My Process](#my-process)
+    - [Built With](#built-with)
+    - [What I Learned](#what-i-learned)
+    - [Continued Development](#continued-development)
+    - [Useful Resources](#useful-resources)
+    - [AI Collaboration](#ai-collaboration)
+  - [Author](#author)
+  - [Acknowledgments](#acknowledgments)
 
 <!--? IN-PROGRESS -->
 <!-- !
-  - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
@@ -23,13 +30,15 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ## Overview
 
-### Screenshot
+### Screenshots
 
-**Desktop Preview**
-![QR code component desktop preview](./images/preview-desktop.png)
+#### Mobile Preview
 
-**Mobile Preview**
 ![QR code component mobile preview](./images/preview-mobile.png)
+
+#### Desktop Preview
+
+![QR code component desktop preview](./images/preview-desktop.png)
 
 ### Links
 
@@ -41,16 +50,16 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - For this one, add the live github page for this project
 !-->
 
-## My process
+## My Process
 
-### Built with
+### Built With
 
 - Semantic HTML5 markup
 - CSS custom properties
 - CSS Grid
 - Layout responsiveness
 
-### What I learned
+### What I Learned
 
 *There are a few topics of focus that I want to cover for this area:*
 
@@ -90,7 +99,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
     ```
 
 - **CSS Vertical Centering:**
-  - This project helped reinforce how vertical centering works in CSS. In the past, I struggled to center elements vertically because the parent container didn't have an explicit height. Using `min-height: 100vh;` alongside CSS Grid's `place-items: center;` solved this without the need for a fixed height.
+  - This project helped reinforce how vertical centering works in CSS. In the past, I struggled to center elements vertically because the parent container didn't have an explicit height. Using `min-height: 100vh;` alongside CSS Grid's `place-items: center;` solved this without the need for a fixed height (and helped with automatic/instinctive responsiveness).
 
     ```CSS
     main {
@@ -100,30 +109,25 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
     }
     ```
 
-- **Professional Git & GitHub Workflow:**
-  - I used this challenge to practice a structured GitHub workflow, which include:
-    1. *Breaking the build into Issues*
-    2. *Placing the issues into a Milestone to track and see the progress of the project build in stages*
-    3. *Working on separate branches that correlated to the current issue type, number, and task/s* (`feat/1-issue-task`, `style/2-issue-task`, `docs/3-issue-task`, *etc*)
-    4. *Merging changes through Pull Requests, rather than just pushing directly into the* `main`
-    5. *Updating local* `main` *before moving on to the next branch and issue task/build*
+- **Professional Git & GitHub Workflow:** *(I used this challenge to practice a structured GitHub workflow)*
+  1. *Breaking the build into Issues*
+  2. *Placing the issues into a Milestone to track and see the progress of the project build in stages*
+  3. *Working on separate branches that correlated to the current issue type, number, and task/s (Example syntax:* `feat/1-issue-task`, `style/2-issue-task`, `docs/3-issue-task`, *etc)*
+  4. *Merging changes through Pull Requests, rather than just pushing directly into the* `main`
+  5. *Updating local* `main` *before moving on to the next branch and issue task/build*
 
-### Continued development
+### Continued Development
 
-<!-- TODO -->
-<!--!
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
--->
-<!--! **Note: Delete this note and the content within this section and replace with your own plans for continued development.** -->
+In future projects, I plan to continue building on CSS and GitHub Workflow by:
 
-### Useful resources
+- Refining multi-column responsive layouts using CSS Grid *and* Flexbox *together*
+- Expanding my use of CSS custom properties to manage colors *as well as* other styling components, which may be useful in larger projects
+- Continuing to practice structured GitHub workflows (issue tracking and branching, pull requests, etc) to stay sharp for collaborative team environments
 
-<!-- TODO -->
-<!--!
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
--->
-<!--! **Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.** -->
+### Useful Resources
+
+- [CSS-TRICKS](https://css-tricks.com/) - This website has **a ton** of useful information on CSS *(as well as HTML & JavaScript)*, especially for [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) and [Grid](https://css-tricks.com/complete-guide-css-grid-layout/) - which include not only guides, but walkthroughs, tutorials, [poster](https://css-tricks.com/wp-content/uploads/2022/02/css-grid-poster.png) cheat-sheets for quick referencing, scenarios/situations you may find yourself in, related articles, and other awesome resources.
+- [Learn X in Y minutes](https://learnxinyminutes.com/) - This website is great - in general - if you are stuck with any language *(literally)*. They break every language down with a downloadable file (usually `.txt`) for users to test if they want. There is even a [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=mujudev.learnxinyminutes) that will open the site and cheat-sheets right inside VS Code so you don't even have to leave your IDE. This website is awesome because it will continue to be a useful resource in whatever language you are learning/coding in the future.
 
 ### AI Collaboration
 
