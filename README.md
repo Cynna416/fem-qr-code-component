@@ -22,8 +22,6 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 <!--? IN-PROGRESS -->
 <!-- !
-  - [AI Collaboration](#ai-collaboration)
-- [Author](#author)
 - [Acknowledgments](#acknowledgments)
 !-->
 <!--! **Note: Delete this note and update the table of contents based on what sections you keep.** -->
@@ -131,28 +129,24 @@ In future projects, I plan to continue building on CSS and GitHub Workflow by:
 
 ### AI Collaboration
 
-<!-- TODO -->
-<!--!
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
+I collaborated with an AI assistant during this build to:
 
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
--->
-<!--! **Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.** -->
+- ***Configure*** a multi-account SSH setup (for the two GitHub accounts that I have - one I used for school, and my personal account).
+- ***Practice*** an issue-driven working/dev branch and pull request workflow (I wanted to imitate a real-world scenario while working on this project).
+- ***Troubleshoot*** CSS vertical centering concepts when I hit a wall
+  
+*(**NOTE:** I asked the AI to please not **tell/give** me the answers, but to **guide/advise** my work and to help put me in the right direction - **THEN explain/breakdown** the concepts after I figure it out; I used AI as a **learning/growing** tool, not a cheat-sheet)*
 
 ## Author
 
-<!-- TODO -->
-<!--!
-- Website - [Add your name here](https://www.your-site.com)
-  - Add GitHub Profile
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-- LinkedIn
-- Other Code accounts with profiles
--->
-<!--! **Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.** -->
+- [GitHub](https://github.com/Cynna416)
+- [Frontend Mentor](https://www.frontendmentor.io/profile/Cynna416)
+- [LinkedIn](https://www.linkedin.com/in/cynthiaelliott16/)
+- [HackerRank](https://www.hackerrank.com/profile/cyn_a_elliott)
+- [Codepen](https://codepen.io/Cynthia-Elliott)
+- [Coddy](https://coddy.tech/user/CynScript?via=share_profile)
+- [codeAcademy](https://www.codecademy.com/profiles/script4352523126)
+- [Daily.dev](https://daily.dev/paradox416)
 
 ## Acknowledgments
 
