@@ -9,6 +9,7 @@
   --color-slate-300: hsl(212, 45%, 89%);
   --color-slate-500: hsl(216, 15%, 48%);
   --color-slate-900: hsl(218, 44%, 22%);
+  --color-footer-anchor: hsl(228, 45%, 44%);
 
   --font-family-base: "Outfit", sans-serif;
   --font-size-body: 0.9375rem;
@@ -36,7 +37,7 @@ article.card {
 }
 
 .card img {
-  width: 420px;
+  width: 26.25rem;
   border-radius: 15px;
 }
 
@@ -55,7 +56,7 @@ article.card {
 
 .card h1,
 .card p {
-  width: 375px;
+  width: 23.4375rem;
   margin-top: 1.6rem;
   margin-bottom: 1.6rem;
   margin-left: auto;
@@ -63,7 +64,7 @@ article.card {
 }
 
 .attribution {
-  color: hsl(218, 44%, 22%);
+  color: var(--color-slate-900);
   font-size: 0.6875rem;
   text-align: center;
   border-top: 2px dotted hsl(212, 45%, 89%);
@@ -71,7 +72,7 @@ article.card {
 }
 
 .attribution a {
-  color: hsl(228, 45%, 44%);
+  color: var(--color-footer-anchor);
   transition: all 3s ease 0;
 }
 
