@@ -34,13 +34,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-<!-- TODO -->
-<!--! 
-- Solution URL: [GitHub Repository](https://your-solution-url.com)
-  - URL to GitHub repo
-- Live Site URL: [Live Demo](https://your-live-site-url.com)
-  - For this one, add the live github page for this project
-!-->
+- Solution URL: [GitHub Repository](https://github.com/Cynna416/fem-qr-code-component)
+- Live Site URL: [Live Demo](https://cynna416.github.io/fem-qr-code-component/)
 
 ## My Process
 
